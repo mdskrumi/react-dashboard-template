@@ -1,6 +1,6 @@
 # React Dashboard Template
 
-This is a flexible and responsive dashboard template created using some of the latest technologies, including React JS, TypeScript, Redux Toolkit, Tailwind CSS, React Router DOM v6, and Vite JS.
+This is a flexible and responsive dashboard template created using some of the latest technologies, including React JS, TypeScript, Redux Toolkit, Tailwind CSS, React Router DOM v7, and Vite JS.
 
 ## Features
 
@@ -18,7 +18,7 @@ This is a flexible and responsive dashboard template created using some of the l
 - [TailwindCSS](https://tailwindcss.com/)
 - [Vite](https://vitejs.dev/) 
 - [TypeScript](https://www.typescriptlang.org/) 
-- [Yarn](https://yarnpkg.com/)
+- [npm](https://www.npmjs.com/)
 
 ## Installation
 
@@ -30,28 +30,16 @@ To use this dashboard template in your project, follow these steps:
 git clone https://github.com/mdskrumi/react-dashboard-template.git
 ```
 
-2. Install the required dependencies using your package manager of choice:
+2. Install the required dependencies with npm:
 
 ```bash
 npm install
-```
-
-or
-
-```bash
-yarn
 ```
 
 3. Run the development server:
 
 ```bash
 npm run dev
-```
-
-or
-
-```bash
-yarn dev
 ```
 
 4. Customize the template to fit your needs!
